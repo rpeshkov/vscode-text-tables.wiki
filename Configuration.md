@@ -1,5 +1,3 @@
-# Configuration
-
 ## Mode
 
 Parameter item: `text-tables.mode`

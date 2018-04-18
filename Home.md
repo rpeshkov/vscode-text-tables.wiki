@@ -1,5 +1,3 @@
-# Wiki
-
 For information about configuring extension, please refer to [Configuration](Configuration) page.
 
 For information about shortcuts, refer to [Shortcuts](Shortcuts) page.
